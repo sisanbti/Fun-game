@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>practice set 1</title>
+    <link rel="stylesheet" href="practice.css">
+</head>
+<body>
+    <button class ="addToCart"
+     onclick=" cartQuantity +=1
+      document.querySelector('#cart-summary').
+      innerText =`Your bag has ${cartQuantity}  items`
+
+     ">Add to cart</button>
+
+    <button class ="wishlist"
+    
+    onclick="
+    cartQuantity -= 1  
+     document.querySelector('#cart-summary').
+      innerText = `Your bag has ${cartQuantity}  items`
+
+    ">Wishlist</button>
+
+    <button class="sale_button" onclick="
+    cartQuantity += 2
+     document.querySelector('#cart-summary').
+      innerText = `Your bag has ${cartQuantity}  items`
+
+    ;">Add to Sale</button>
+
+    <h1 id="cart-summary">Your bag has 0 items</h1>
+    <script>
+      let cartQuantity = 0;
+      document.querySelector('#cart-summary').
+      innerText = `Your bag has ${cartQuantity}  items`
+
+
+    </script>
+    
+</body>
+</html>

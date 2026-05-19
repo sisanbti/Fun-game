@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Fun Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <h1>Scissor Paper Rock Game</h1>
+
+    <button
+      onclick="
+       computerChoice = generateComputerChoice();
+       resultMsg = getResult('Scissor',computerChoice);
+       showResult('Scissor',computerChoice,resultMsg);
+      ">Scissor</button>
+
+    <button
+      onclick="
+       computerChoice = generateComputerChoice();
+       resultMsg = getResult('Paper',computerChoice);
+       showResult('Paper',computerChoice,resultMsg);
+    ">Paper</button>
+
+
+    <button
+      onclick="
+       computerChoice = generateComputerChoice();
+       resultMsg = getResult('Rock',computerChoice);
+       showResult('Rock',computerChoice,resultMsg);
+      ">Rock</button>
+
+   <script>
+    
+    let computerChoice;
+    let resultMsg;
+
+    let score = {
+      win: 0,
+      lost: 0,
+      tie: 0 ,
+    };
+    
+
+    function generateComputerChoice (){
+      let randomNumber = Math.random() * 3;
+      
+      
+      if (randomNumber < 1)
+      { return 'Scissor' ;
+        
+      } else if (randomNumber < 2)
+      { return'Rock';
+        
+      } else {
+        return 'Paper';
+         
+      }
+
+      
+    }
+
+    function getResult(userMove,computerMove){
+      if (userMove === 'Scissor'){
+         if (computerMove === 'Rock')
+         { score.lost++;
+           return'computer won the game ';
+         } else if ( computerMove === 'Paper')
+         { score.win++;
+            return 'user won the game ';
+         } else if(computerMove === 'Scissor')
+         { score.tie++;
+            return`It's a tie `;
+         }
+      }
+      else if (userMove ==='Paper'){
+         if (computerMove === 'Rock')
+         { score.win++;
+            return'user won the game ';
+         } else if ( computerMove === 'Scissor')
+         {score.lost++;
+            return'computer won the game ';
+         } else if (computerMove ==='Paper')
+         { score.tie++;
+            return`It's a tie `;
+         }
+
+
+      }
+      else if (userMove=== 'Rock') {
+          if (computerMove === 'Scissor')
+          { score.win++;
+             return'user won the game ';
+               } else if ( computerMove === 'Paper')
+               { score.lost++;
+               return'computer won the game ';
+               } else if (computerMove === 'Rock')
+               { score.tie++;
+               return`It's a tie `;
+               }
+
+      }
+
+    }
+
+    function showResult(userMove,computerMove,result){
+      console.log(score);
+      
+      alert(`Your choice is ${userMove}   .Computer choice is ${computerMove} 
+      
+      
+      ${result}
+      
+      win:${score.win}  lost:${score.lost} tie:${score.tie}`);
+
+    }
+
+
+
+   </script>
+   
+</body>
+</html>

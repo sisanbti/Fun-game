@@ -1,0 +1,23 @@
+.addToCart{
+   
+    padding: 5px 35px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 10px;
+   
+}
+
+.wishlist{
+ 
+    padding:5px 55px;
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+
+.sale_button{
+        padding: 5px 35px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 10px;
+}

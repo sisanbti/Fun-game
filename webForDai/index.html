@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel & Fresh | Gas, Food, & Grocery</title>
+    <script src="https://tailwindcss.com"></script>
+    <link href="https://cloudflare.com" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com'); background-size: cover; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container">
+            <div class="text-2xl font-bold text-blue-700">FUEL & FRESH</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#gas" class="hover:text-blue-600">Gas Prices</a>
+                <a href="#food" class="hover:text-blue-600">Food Menu</a>
+                <a href="#grocery" class="hover:text-blue-600">Grocery</a>
+                <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Live Gas Prices -->
+    <header class="hero-gradient h-[500px] flex items-center justify-center text-center text-white">
+        <div class="px-4">
+            <h1 class="text-5xl font-bold mb-4">Fuel Up & Eat Fresh</h1>
+            <p class="text-xl mb-8">Premium fuel and chef-prepared meals, all in one stop.</p>
+            <div id="gas" class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20">
+                <div><p class="text-sm uppercase">Regular</p><p class="text-3xl font-bold">$3.45</p></div>
+                <div><p class="text-sm uppercase">Premium</p><p class="text-3xl font-bold">$3.89</p></div>
+                <div><p class="text-sm uppercase">Diesel</p><p class="text-3xl font-bold">$4.12</p></div>
+                <div><p class="text-sm uppercase">EV Charge</p><p class="text-3xl font-bold">$0.22/kWh</p></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Food Order Ahead Section -->
+    <section id="food" class="container mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold mb-8 text-center">Order Ahead: Fresh Food</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Food Item 1 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border hover:shadow-2xl transition">
+                <img src="https://unsplash.com" alt="Sandwich" class="h-48 w-full object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-xl mb-2">Artisan Club Sandwich</h3>
+                    <p class="text-gray-600 text-sm mb-4">Fresh turkey, bacon, and avocado on toasted sourdough.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-blue-700 font-bold">$8.99</span>
+                        <button onclick="addToCart('Sandwich')" class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+            <!-- More Food Items can be added here -->
+        </div>
+    </section>
+
+    <!-- Grocery Quick-Picks -->
+    <section id="grocery" class="bg-gray-100 py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Grocery Essentials</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="bg-white p-4 rounded-lg shadow w-40">🥤 <p class="mt-2 font-medium">Beverages</p></div>
+                <div class="bg-white p-4 rounded-lg shadow w-40">🍪 <p class="mt-2 font-medium">Snacks</p></div>
+                <div class="bg-white p-4 rounded-lg shadow w-40">🥛 <p class="mt-2 font-medium">Dairy/Milk</p></div>
+                <div class="bg-white p-4 rounded-lg shadow w-40">🔋 <p class="mt-2 font-medium">Electronics</p></div>
+            </div>
+            <button class="mt-10 border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-full font-bold hover:bg-blue-600 hover:text-white transition">Browse All Groceries</button>
+        </div>
+    </section>
+
+    <!-- Interactive Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="text-xl font-bold mb-4">Visit Us</h4>
+                <p>123 Highway Exit, Springfield</p>
+                <p>Open 24/7 for Fuel & Convenience</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                <ul>
+                    <li><a href="#" class="hover:underline">Loyalty Rewards</a></li>
+                    <li><a href="#" class="hover:underline">Fleet Cards</a></li>
+                    <li><a href="#" class="hover:underline">Contact Support</a></li>
+                </ul>
+            </div>
+            <div class="flex flex-col items-start">
+                <h4 class="text-xl font-bold mb-4">Get the App</h4>
+                <button class="bg-black text-white px-6 py-2 rounded-lg flex items-center mb-2">
+                    <i class="fab fa-apple mr-2 text-xl"></i> App Store
+                </button>
+                <button class="bg-black text-white px-6 py-2 rounded-lg flex items-center">
+                    <i class="fab fa-google-play mr-2 text-xl"></i> Google Play
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function addToCart(item) {
+            alert(item + " added to your mobile order! Check out at the 'Order Now' tab.");
+        }
+    </script>
+</body>
+</html>
+

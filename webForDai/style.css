@@ -1,0 +1,13 @@
+.hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com'); background-size: cover; }
+/* bg-white shadow-md sticky top-0 z-50 */
+nav{
+    background: rgb(243, 241, 241);
+    top: 0px;
+    z-index: 50px;
+    }
+
+.container{
+    /* mx-auto px-6 py-4 flex justify-between items-center */
+    max-width: auto;
+    pa
+}    
